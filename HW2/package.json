@@ -1,0 +1,29 @@
+{
+  "name": "hw2",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc",
+    "qa": "node dist/run-qa.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@types/json-schema": "^7.0.15",
+    "@types/node": "^26.6.12"
+  },
+  "dependencies": {
+    "@ai-sdk/openai": "^4.0.145",
+    "@axe-core/playwright": "^4.14.1",
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "ai": "^7.1.21",
+    "diff": "^8.0.4",
+    "playwright": "^1.66.1",
+    "typescript": "5.9.3",
+    "zod": "^4.6.7"
+  }
+}
