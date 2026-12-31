@@ -1,0 +1,8 @@
+{
+"results": ["win", "draw", "loss", "draw"],  "standings": [
+    { "club": "North City", "points": 18 },
+    { "club": "River United", "points": 14 },
+    { "club": "Man Dan FC", "points": 9 },
+    { "club": "East Rovers", "points": 7 }
+  ]
+}
