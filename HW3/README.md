@@ -1,1 +1,8 @@
-https://chatgpt.com/s/cx_6b35e83c08ec8191b4d2ca65764f49c8
+
+
+## Live dashboard
+
+https://man-dan-fc-hw3.vercel.app/
+
+## Link chat
+https://chatgpt.com/s/cx_6b35ed9a8db08191a282b52f6cac32bc
