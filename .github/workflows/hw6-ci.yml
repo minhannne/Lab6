@@ -1,0 +1,28 @@
+name: HW6 CI Quality Pipeline
+
+on: [push, pull_request]
+
+jobs:
+  quality-gate:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: HW6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: HW6/package-lock.json
+      - run: npm ci
+      - name: TypeScript strict check
+        run: npm run typecheck
+      - name: Linter check
+        run: npm run lint
+      - name: Unit and integration tests
+        run: npm test
+      - name: Install Playwright browser
+        run: npx playwright install --with-deps chromium
+      - name: End-to-end tests
+        run: npm run test:e2e
